@@ -1,3 +1,9 @@
+# entrega-intermediaria
+
+https://felipeantoniom.github.io/projeto-final-BO/
+usei o github pages para subir o branch da atividade intermediaria
+
+
 #  AquaTrack - Controle de Hidratação Diária
 
 O **AquaTrack** é uma aplicação simples via linha de comando (CLI) desenvolvida em Python. O objetivo do projeto é ajudar os usuários a registrarem e monitorarem seu consumo de água diário em relação a uma meta estabelecida, resolvendo a dificuldade comum de metrificar a hidratação ao longo do dia.
@@ -39,3 +45,7 @@ aquatrack/
 ├── main.py                  # Ponto de entrada da aplicação
 ├── requirements.txt         # Dependências do projeto
 └── README.md                # Documentação
+
+
+
+
