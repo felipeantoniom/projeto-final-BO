@@ -3,6 +3,20 @@
 https://felipeantoniom.github.io/projeto-final-BO/
 usei o github pages para subir o branch da atividade intermediaria
 
+### 1. Integração com API Externa (Open-Meteo) 
+A hidratação ideal varia de acordo com o clima. O AquaTrack agora consome a API pública e gratuita **Open-Meteo** para verificar a temperatura local do usuário.
+- **Regra de Negócio:** Se a temperatura atual for igual ou superior a 30°C, o sistema adiciona automaticamente **500ml** à meta diária de ingestão de água.
+- **Resiliência:** Caso a API falhe ou o usuário esteja offline, o sistema trata o erro silenciosamente e mantém a meta padrão de hidratação.
+
+### 2. Testes de Integração Automatizados 
+Para garantir a qualidade do software e assegurar que a comunicação com o serviço externo funcione corretamente sem depender da internet, implementamos testes de integração.
+- Utilização da biblioteca `unittest.mock` do Python para simular a resposta HTTP (Mock) da API Open-Meteo.
+- Validação do fluxo de extração de dados JSON.
+
+### 3. rodar test na maquina 
+- pip install requests
+- python -m unittest .\testar_api.py
+
 
 #  AquaTrack - Controle de Hidratação Diária
 
