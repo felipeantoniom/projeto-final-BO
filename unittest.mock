@@ -1,0 +1,19 @@
+import unittest
+from unittest.mock import patch
+# Supondo que sua função buscar_temperatura_atual está no arquivo api_clima.py
+from api_clima import buscar_temperatura_atual 
+
+class TestIntegracaoClima(unittest.TestCase):
+
+    @patch('api_clima.requests.get')
+    def test_buscar_temperatura_sucesso(self, mock_get):
+        # Simulando o JSON que a API real retornaria
+        mock_get.return_value.status_code = 200
+        mock_get.return_value.json.return_value = {
+            "current_weather": {"temperature": 32.5}
+        }
+        
+        temperatura = buscar_temperatura_atual(-15.78, -47.93) # Coordenadas de exemplo
+        
+        # Valida se a nossa aplicação leu o dado simulado corretamente
+        self.assertEqual(temperatura, 32.5)
